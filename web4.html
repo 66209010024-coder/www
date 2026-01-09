@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ชำระเงิน - EL CLASICO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700;800&display=swap');
+        body { font-family: 'Kanit', sans-serif; background-color: #f8f9fa; margin: 0; }
+        header { background-color: white; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+        .logo { font-weight: 900; font-size: 24px; text-decoration: none; color: black; }
+        nav a { text-decoration: none; color: #555; margin-left: 30px; font-size: 15px; font-weight: 600; }
+        .container { max-width: 500px; margin: 50px auto; background: white; padding: 40px; border-radius: 25px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .bank-card { background: linear-gradient(135deg, #800020 0%, #4a0012 100%); color: white; padding: 30px; border-radius: 20px; text-align: left; margin-bottom: 20px; }
+        .account-number { font-size: 28px; font-weight: 800; letter-spacing: 2px; }
+        .submit-btn { width: 100%; background: #000; color: white; padding: 18px; border: none; border-radius: 50px; font-weight: 800; cursor: pointer; }
+    </style>
+</head>
+<body>
+<header>
+    <a href="web1.htm" class="logo">EL CLASICO</a>
+    <nav>
+        <a href="web1.htm">หน้าแรก</a>
+        <a href="web5.html">ข่าวสาร</a>
+        <a href="web2.HTML">ตะกร้าสินค้า</a>
+        <a href="web4.html" style="color: #bfa34b;">ชำระเงิน</a>
+        <a href="Web3.HTML">ติดต่อเรา</a>
+    </nav>
+</header>
+<div class="container">
+    <h1>ชำระเงิน</h1>
+    <div class="bank-card">
+        <div>ธนาคารออมสิน</div>
+        <div class="account-number">999-999-9999</div>
+        <div style="margin-top:10px; opacity:0.8;">ชื่อบัญชี: บจก. เอล กลาซิโก้ ช็อป</div>
+    </div>
+    <div style="margin-bottom:20px; color:#000000; background:#fdf8e9; padding:15px; border-radius:10px;">
+        แจ้งปัญหาโทร: 000-000-0000
+    </div>
+    <form onsubmit="alert('ยืนยันเรียบร้อย'); return false;" style="text-align:left;">
+        <label>ชื่อผู้โอน</label>
+        <input type="text" style="width:100%; padding:12px; margin:10px 0; border:1px solid #ddd; border-radius:10px;" required>
+        <label>แนบสลิป</label>
+        <input type="file" style="margin:10px 0;" required>
+        <button type="submit" class="submit-btn">ยืนยันการชำระเงิน</button>
+    </form>
+</div>
+</body>
+</html>

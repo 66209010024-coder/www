@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ตะกร้าสินค้า - EL CLASICO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700;800&display=swap');
+
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: #fcfcfc;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ส่วนหัวเมนู */
+        header {
+            background-color: white;
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: 900; font-size: 24px; text-decoration: none; color: black; letter-spacing: 1px; }
+        nav a { text-decoration: none; color: #555; margin-left: 30px; font-size: 15px; font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: #bfa34b; }
+
+        /* กล่องตะกร้าสินค้า */
+        .cart-container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.05);
+        }
+
+        h1 { font-size: 32px; font-weight: 800; margin-bottom: 40px; text-align: center; color: #000; }
+
+        /* รายการสินค้า */
+        .product-item {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .check-area { margin-right: 20px; }
+        .check-area input[type="checkbox"] { width: 22px; height: 22px; cursor: pointer; accent-color: #bfa34b; }
+
+        .product-img { 
+            width: 100px; 
+            height: 100px; 
+            object-fit: contain; 
+            border-radius: 12px; 
+            background: #f9f9f9;
+        }
+
+        .product-details { flex-grow: 1; padding-left: 25px; }
+        .product-name { font-weight: 700; font-size: 18px; margin-bottom: 5px; }
+        .product-meta { color: #888; font-size: 14px; }
+
+        .quantity-area { display: flex; align-items: center; gap: 10px; margin-right: 30px; }
+        .quantity-area input { 
+            width: 50px; 
+            padding: 8px; 
+            border: 1px solid #eee; 
+            border-radius: 8px; 
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .product-price { font-weight: 800; font-size: 20px; color: #000; min-width: 120px; text-align: right; }
+
+        /* สรุปยอดเงิน */
+        .total-section {
+            text-align: right;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #000;
+        }
+
+        .total-label { font-size: 18px; color: #666; margin-right: 15px; }
+        .total-amount { font-size: 38px; font-weight: 900; color: #bfa34b; }
+
+        /* ปุ่มกด */
+        .checkout-btn {
+            display: block;
+            width: 100%;
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 35px;
+            font-weight: 800;
+            font-size: 18px;
+            transition: 0.4s;
+        }
+        .checkout-btn:hover { background: #bfa34b; transform: translateY(-3px); }
+
+        .back-link { display: block; text-align: center; margin-top: 20px; color: #bbb; text-decoration: none; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="web1.htm" class="logo">EL CLASICO</a>
+    <nav>
+        <a href="web1.htm">หน้าแรก</a>
+        <a href="web5.html">ข่าวสาร</a>
+        <a href="web2.HTML" style="color: #bfa34b;">ตะกร้าสินค้า</a>
+        <a href="web4.html">ชำระเงิน</a>
+        <a href="Web3.HTML">ติดต่อเรา</a>
+    </nav>
+</header>
+
+<div class="cart-container">
+    <h1>ตะกร้าสินค้าของคุณ</h1>
+
+    <div class="product-item">
+        <div class="check-area">
+            <input type="checkbox" class="item-checkbox" data-price="3500" checked onchange="calculate()">
+        </div>
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTKjR1nIq_hSXvxT3Y0K05xXfqUC5kywsa-qWIH0RNyRmx_-vFWBs-A06Id9fr66E2RALRv-KjJNsqBFF35Hr-DCFMkHvmyowiPNcpuzkqe0yu-ibJG2t10Fzby421egckMwylI2Q&usqp=CAc" class="product-img">
+        <div class="product-details">
+            <div class="product-name">เสื้อเหย้า เรอัล มาดริด 24/25</div>
+            <div class="product-meta">ไซส์: M | เวอร์ชั่นนักเตะ</div>
+        </div>
+        <div class="quantity-area">
+            <input type="number" class="item-qty" value="1" min="1" oninput="calculate()">
+        </div>
+        <div class="product-price">฿3,500.00</div>
+    </div>
+
+    <div class="product-item">
+        <div class="check-area">
+            <input type="checkbox" class="item-checkbox" data-price="3400" checked onchange="calculate()">
+        </div>
+        <img src="https://f.lnwfile.com/_/f/_raw/gr/23/az.png" class="product-img">
+        <div class="product-details">
+            <div class="product-name">เสื้อเหย้า บาร์เซโลน่า 24/25</div>
+            <div class="product-meta">ไซส์: L | เวอร์ชั่นแฟนบอล</div>
+        </div>
+        <div class="quantity-area">
+            <input type="number" class="item-qty" value="1" min="1" oninput="calculate()">
+        </div>
+        <div class="product-price">฿3,400.00</div>
+    </div>
+
+    <div class="total-section">
+        <span class="total-label">ยอดรวมทั้งหมด</span>
+        <span class="total-amount">฿<span id="grandTotal">0.00</span></span>
+    </div>
+
+    <a href="web4.html" class="checkout-btn">ดำเนินการชำระเงิน</a>
+    <a href="web1.htm" class="back-link">← กลับไปเลือกซื้อสินค้า</a>
+</div>
+
+<script>
+    function calculate() {
+        const checkboxes = document.querySelectorAll('.item-checkbox');
+        const quantities = document.querySelectorAll('.item-qty');
+        let total = 0;
+
+        checkboxes.forEach((checkbox, index) => {
+            if (checkbox.checked) {
+                const price = parseFloat(checkbox.getAttribute('data-price'));
+                const qty = parseInt(quantities[index].value) || 0;
+                total += price * qty;
+            }
+        });
+
+        document.getElementById('grandTotal').innerText = total.toLocaleString(undefined, {
+            minimumFractionDigits: 2,
+            maximumFractionDigits: 2
+        });
+    }
+
+    // เรียกใช้ฟังก์ชันทันทีที่โหลดหน้าจอ
+    window.onload = calculate;
+</script>
+
+</body>
+</html>

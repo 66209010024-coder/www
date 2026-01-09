@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ติดต่อเรา - EL CLASICO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+        body { font-family: 'Kanit', sans-serif; text-align: center; margin: 0; }
+        header { background-color: white; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; }
+        .logo { font-weight: 900; font-size: 24px; text-decoration: none; color: black; }
+        nav a { text-decoration: none; color: #555; margin-left: 30px; font-size: 15px; font-weight: 600; }
+        .contact-box { max-width: 600px; margin: 50px auto; padding: 40px; border-radius: 20px; background: #f9f9f9; }
+        .phone-number { font-size: 40px; font-weight: 800; color: #bfa34b; margin: 20px 0; }
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0; border: 1px solid #ddd; border-radius: 10px; box-sizing: border-box; }
+        .send-btn { width: 100%; background: #000; color: #fff; padding: 15px; border: none; border-radius: 50px; font-weight: 700; cursor: pointer; }
+    </style>
+</head>
+<body>
+<header>
+    <a href="web1.htm" class="logo">EL CLASICO</a>
+    <nav>
+        <a href="web1.htm">หน้าแรก</a>
+        <a href="web5.html">ข่าวสาร</a>
+        <a href="web2.HTML">ตะกร้าสินค้า</a>
+        <a href="web4.html">ชำระเงิน</a>
+        <a href="Web3.HTML" style="color: #bfa34b;">ติดต่อเรา</a>
+    </nav>
+</header>
+<div class="contact-box">
+    <h1>ติดต่อเจ้าหน้าที่</h1>
+    <p>สอบถามข้อมูลเพิ่มเติมได้ที่</p>
+    <div class="phone-number">000-000-0000</div>
+    <form onsubmit="alert('ส่งข้อความแล้ว'); return false;">
+        <input type="text" placeholder="ชื่อของคุณ" required>
+        <input type="email" placeholder="อีเมล" required>
+        <textarea placeholder="ข้อความของคุณ" rows="5"></textarea>
+        <button type="submit" class="send-btn">ส่งข้อความ</button>
+    </form>
+</div>
+</body>
+</html>

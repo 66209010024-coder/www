@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เอล กลาซิโก้ - หน้าแรก</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700;900&display=swap');
+        body { font-family: 'Kanit', sans-serif; margin: 0; background-color: #fff; }
+        header { display: flex; justify-content: space-between; align-items: center; padding: 20px 10%; background: white; border-bottom: 1px solid #f0f0f0; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 26px; font-weight: 900; color: #000; text-decoration: none; }
+        nav a { margin-left: 35px; text-decoration: none; color: #555; font-size: 15px; font-weight: 600; transition: 0.3s; }
+        nav a:hover { color: #bfa34b; }
+        .hero { height: 450px; background: linear-gradient(135deg, #fcfcfc 65%, #800020 35%); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+        .hero h1 { font-size: 80px; font-weight: 900; color: #bfa34b; margin: 0; }
+        .hero-logos { display: flex; gap: 100px; margin-top: 30px; }
+        .hero-logos img { height: 120px; }
+        .section-title { text-align: center; margin: 60px 0 40px; font-size: 32px; font-weight: 900; }
+        .product-grid { display: grid; grid-template-columns: repeat(2, 380px); justify-content: center; gap: 40px; padding-bottom: 80px; }
+        .product-card { background: #fff; border: 1px solid #eee; padding: 30px; border-radius: 25px; text-align: center; transition: 0.4s; }
+        .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .product-card img { width: 100%; border-radius: 15px; }
+        .price { font-size: 20px; color: #bfa34b; font-weight: 700; margin: 15px 0; }
+        .btn-buy { display: inline-block; background: #000; color: #fff; padding: 12px 50px; text-decoration: none; border-radius: 50px; font-weight: 700; }
+    </style>
+</head>
+<body>
+<header>
+    <a href="web1.htm" class="logo">EL CLASICO</a>
+    <nav>
+        <a href="web1.htm" style="color: #bfa34b;">หน้าแรก</a>
+        <a href="web5.html">ข่าวสาร</a>
+        <a href="web2.HTML">ตะกร้าสินค้า</a>
+        <a href="web4.html">ชำระเงิน</a>
+        <a href="Web3.HTML">ติดต่อเรา</a>
+    </nav>
+</header>
+<div class="hero">
+    <h1>EL CLÁSICO</h1>
+    <div class="hero-logos">
+        <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg">
+        <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg">
+    </div>
+</div>
+<h2 class="section-title">สินค้าแนะนำ</h2>
+<div class="product-grid">
+    <div class="product-card">
+        <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTKjR1nIq_hSXvxT3Y0K05xXfqUC5kywsa-qWIH0RNyRmx_-vFWBs-A06Id9fr66E2RALRv-KjJNsqBFF35Hr-DCFMkHvmyowiPNcpuzkqe0yu-ibJG2t10Fzby421egckMwylI2Q&usqp=CAc">
+        <h3>เสื้อเหย้า เรอัล มาดริด 24/25</h3>
+        <div class="price">฿3,500.00</div>
+        <a href="web2.HTML" class="btn-buy">สั่งซื้อตอนนี้</a>
+    </div>
+    <div class="product-card">
+        <img src="https://f.lnwfile.com/_/f/_raw/gr/23/az.png">
+        <h3>เสื้อเหย้า บาร์เซโลน่า 24/25</h3>
+        <div class="price">฿3,400.00</div>
+        <a href="web2.HTML" class="btn-buy">สั่งซื้อตอนนี้</a>
+    </div>
+</div>
+</body>
+</html>
